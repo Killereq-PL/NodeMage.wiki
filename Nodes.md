@@ -1,55 +1,71 @@
-This page contains info for all the available nodes.
+This page (will) contain info for all the available nodes, split into their respective categories.
 
-## Add _`(Basic/Add)`_
+***
 
-## Multiply _`(Basic/Multiply)`_
+## `Basic`
 
-## Blend _`(Basic/Blend)`_
+* ###  Add _`(basic_add)`_
 
-## Convert To Grayscale _`(Basic/Convert To Grayscale)`_
+* ###  Multiply _`(basic_multiply)`_
 
-## Map Color _`(Basic/Map Color)`_
+* ###  Blend _`(basic_blend)`_      
 
-## Channel Split _`(Basic/Channel Split)`_
+* ###  Convert To Grayscale _`(basic_converttograyscale)`_
 
-## Channel Join _`(Basic/Channel Join)`_
+* ###  Map Color _`(basic_mapcolor)`_
 
-## Perlin _`(Noise/Perlin)`_
+* ###  Channel Split _`(basic_channelsplit)`_
 
-## Simplex _`(Noise/Simplex)`_
+* ###  Channel Join _`(basic_channeljoin)`_
 
-## Voronoi _`(Noise/Voronoi)`_
+## `Noise`
 
-## Worley _`(Noise/Worley)`_
+* ###  Perlin _`(noise_perlin)`_
 
-## Blur _`(Filter/Blur)`_
+* ###  Simplex _`(noise_simplex)`_
 
-## Sharpen _`(Filter/Sharpen)`_
+* ###  Voronoi _`(noise_voronoi)`_
 
-## Edge Detection _`(Filter/Edge Detection)`_
+* ###  Worley _`(noise_worley)`_
 
-## Emboss _`(Filter/Emboss)`_
+## `Filter`
 
-## Gaussian Blur _`(Filter/Gaussian Blur)`_
+* ###  Blur _`(filter_blur)`_
 
-## Rotate _`(Transform/Rotate)`_
+* ###  Sharpen _`(filter_sharpen)`_
 
-## Scale _`(Transform/Scale)`_
+* ###  Edge Detection _`(filter_edgedetection)`_
 
-## Translate _`(Transform/Translate)`_
+* ###  Emboss _`(filter_emboss)`_
 
-## Flip _`(Transform/Flip)`_
+* ###  Gaussian Blur _`(filter_gaussianblur)`_
 
-## Mirror _`(Transform/Mirror)`_
+## `Transform`
 
-## Seed _`(Random/Seed)`_
+* ###  Rotate _`(transform_rotate)`_
 
-## Range _`(Random/Range)`_
+* ###  Scale _`(transform_scale)`_
 
-## Texture _`(Input/Texture)`_
+* ###  Translate _`(transform_translate)`_
 
-## Color _`(Input/Color)`_
+* ###  Flip _`(transform_flip)`_
 
-## Preview _`(Output/Preview)`_
+* ###  Mirror _`(transform_mirror)`_
 
-## Export _`(Output/Export)`_
+## `Random`
+
+* ###  Seed _`(random_seed)`_
+
+* ###  Range _`(random_range)`_
+
+## `Input`
+
+* ###  Texture _`(input_texture)`_
+
+* ###  Color _`(input_color)`_
+
+## `Output`
+
+* ###  Preview _`(output_preview)`_
+
+* ###  Export _`(output_export)`_
